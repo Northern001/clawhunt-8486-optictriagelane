@@ -1,0 +1,12 @@
+body{margin:0;background:#0f172a;color:#e2e8f0;font:15px/1.5 Segoe UI,Arial,sans-serif}
+main{max-width:900px;margin:24px auto;padding:0 20px}
+h1{margin:0 0 4px;font-size:24px;color:#f8fafc}.sub{margin:0 0 16px;color:#94a3b8}
+.bar,.form{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0;background:#1e293b;padding:12px;border-radius:8px}
+input,select,button,textarea{font:inherit;padding:5px 8px;border-radius:5px;border:1px solid #475569;background:#0f172a;color:#f8fafc}
+button{cursor:pointer;background:#2563eb;border-color:#2563eb}
+button:hover{background:#1d4ed8}
+.hud{font-family:Consolas,monospace;background:#020617;padding:10px;border-radius:6px;margin:10px 0;white-space:pre-wrap}
+canvas{display:block;background:#020617;border:1px solid #334155;border-radius:6px}
+textarea{width:100%;box-sizing:border-box;margin-top:8px;font-family:Consolas,monospace}
+ul{max-height:240px;overflow:auto;background:#020617;padding:12px 30px;border-radius:6px;font-family:Consolas,monospace}
+.status{color:#94a3b8}

@@ -1,0 +1,27 @@
+{
+ "mode": "OpticTriageLane",
+ "optometristCap": 3,
+ "dilationLockWindows": 2,
+ "lanes": [
+  {
+   "id": "L1",
+   "optometrist": "Opt-A",
+   "dilationLockUntil": 0
+  },
+  {
+   "id": "L2",
+   "optometrist": "Opt-B",
+   "dilationLockUntil": 0
+  },
+  {
+   "id": "L3",
+   "optometrist": "Opt-C",
+   "dilationLockUntil": 0
+  },
+  {
+   "id": "L4",
+   "optometrist": "Opt-A",
+   "dilationLockUntil": 0
+  }
+ ]
+}

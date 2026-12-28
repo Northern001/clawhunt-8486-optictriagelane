@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpticTriageLane — Reference</title><link rel="stylesheet" href="styles.css"></head>
+<body><main><h1>OpticTriageLane</h1><p class="sub">a medical appointment website for a fictional eye clinic with slit-lamp lanes and dilation wait-lock windows</p>
+<section class="bar"><label>Seed <input id="seed" value="OT-44"></label><button id="btn-reset">Reset</button></section>
+<div id="hud" class="hud"></div>
+<section class="form">
+<label>ID <input id="bid" placeholder="auto"></label>
+<label>Day <input id="day" type="number" value="1" min="1" max="14"></label>
+<label>Window <input id="window" type="number" value="1" min="1" max="12"></label>
+<label>Slot <select id="slot"><option value="L1">L1</option><option value="L2">L2</option><option value="L3">L3</option><option value="L4">L4</option></select></label>
+<label>Group <select id="group"><option value="adult">adult</option></select></label>
+<label>Dose <select id="dose"><option value="standard">standard</option><option value="booster">booster</option><option value="pediatric">pediatric</option><option value="flu">flu</option></select></label>
+<label>Stop <select id="stop"><option value="A">A</option></select></label>
+<label>Hold minutes <input id="hold" type="number" value="15"></label>
+<label><input id="dilation" type="checkbox"> dilation</label>
+<button id="btn-book">Submit booking</button></section>
+<ul id="rows"></ul></main><script src="engine.js"></script><script src="renderer.js"></script></body></html>

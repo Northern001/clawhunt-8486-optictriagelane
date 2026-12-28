@@ -1,0 +1,5 @@
+slot_id,window,capacity,constraint
+L1,lane,3,Opt-A
+L2,lane,3,Opt-B
+L3,lane,3,Opt-C
+L4,lane,3,Opt-A
